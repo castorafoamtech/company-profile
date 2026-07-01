@@ -112,6 +112,11 @@ body{font-family:'Montserrat',sans-serif;background:#050911;color:#eaedf5;overfl
   -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;
   margin-bottom:1.6rem;opacity:0;animation:fsu .9s .38s both,nameShimmer 9s linear 2.5s infinite}
 .h-amp{color:var(--t2);font-weight:400;font-size:.7em;-webkit-text-fill-color:var(--t2);background:none}
+.h-pp{display:inline-flex;align-items:center;gap:.4rem;font-size:.62rem;letter-spacing:.06em;font-weight:600;
+  color:var(--t2);text-decoration:none;margin-bottom:2.1rem;padding:.4rem .9rem;border-radius:50px;
+  border:1px solid rgba(201,168,108,.14);transition:all .3s;
+  opacity:0;animation:fsu .8s .48s both}
+.h-pp:hover{color:var(--gl);border-color:rgba(201,168,108,.34);background:rgba(201,168,108,.05)}
 .h-mk{font-size:clamp(.75rem,2vw,.9rem);letter-spacing:.14em;text-transform:uppercase;font-weight:600;
   color:var(--t2);margin-bottom:1rem;opacity:0;animation:fsu .8s .55s both}
 .h-verts{display:flex;flex-wrap:wrap;justify-content:center;gap:.6rem 1rem;margin-bottom:2.1rem;
@@ -146,14 +151,6 @@ body{font-family:'Montserrat',sans-serif;background:#050911;color:#eaedf5;overfl
   color:var(--g);text-decoration:none;transition:all .3s}
 .bs:hover{background:rgba(201,168,108,.14);transform:translateY(-2px)}
 
-/* ═══ PERSONAL PORTFOLIO STRIP ════════════ */
-#pport{position:relative;padding:2.4rem 1.75rem;background:linear-gradient(90deg,var(--d),rgba(201,168,108,.045),var(--d));
-  border-top:1px solid rgba(201,168,108,.08);border-bottom:1px solid rgba(201,168,108,.08);
-  text-align:center}
-.pp-i{max-width:640px;margin:0 auto;display:flex;flex-direction:column;align-items:center;gap:.9rem}
-.pp-t{font-size:.78rem;line-height:1.7;color:var(--t2)}
-.pp-t strong{color:var(--t1)}
-
 /* ═══ VERTICAL SECTIONS ═══════════════════ */
 .vert{position:relative;padding:7rem 1.75rem;overflow:hidden}
 .vert:nth-of-type(odd){background:linear-gradient(180deg,var(--d) 0%,var(--m) 50%,var(--d) 100%)}
@@ -173,11 +170,11 @@ body{font-family:'Montserrat',sans-serif;background:#050911;color:#eaedf5;overfl
   box-shadow:0 30px 80px rgba(0,0,0,.5),0 0 0 1px rgba(201,168,108,.14)}
 .v-frame img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;filter:contrast(1.05) saturate(.92)}
 .v-frame::after{content:'';position:absolute;inset:0;
-  background:linear-gradient(180deg,transparent 55%,rgba(5,9,17,.55) 100%);pointer-events:none}
-.v-tag{position:absolute;bottom:1.1rem;left:1.1rem;right:1.1rem;
+  background:linear-gradient(0deg,transparent 65%,rgba(5,9,17,.5) 100%);pointer-events:none}
+.v-tag{position:absolute;top:1.1rem;left:1.1rem;display:inline-block;max-width:calc(100% - 2.2rem);
   background:rgba(5,9,17,.82);backdrop-filter:blur(16px);border:1px solid rgba(201,168,108,.18);
-  border-radius:12px;padding:.7rem 1rem;font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;
-  font-weight:700;color:var(--gl);z-index:2}
+  border-radius:50px;padding:.55rem 1.1rem;font-size:.6rem;letter-spacing:.08em;text-transform:uppercase;
+  font-weight:700;color:var(--gl);z-index:2;white-space:nowrap}
 .v-sub-img{position:absolute;width:38%;bottom:-1.4rem;right:-1.4rem;border-radius:14px;overflow:hidden;
   box-shadow:0 20px 46px rgba(0,0,0,.55),0 0 0 1px rgba(201,168,108,.22);z-index:3}
 .v-grid.alt .v-sub-img{right:auto;left:-1.4rem}
@@ -322,6 +319,7 @@ footer{padding:2.2rem 1.75rem 3rem;border-top:1px solid rgba(201,168,108,.07);te
   <div class="hi">
     <p class="h-ey">A Diversified Manufacturing &amp; Engineering Group</p>
     <h1 class="h-name">Mahabhadra Shah <span class="h-amp">&amp;</span> Mahayash Shah</h1>
+    <a href="https://tinyurl.com/Mahabhadra" target="_blank" rel="noopener noreferrer" class="h-pp">View Mahabhadra Shah's Personal Portfolio ↗</a>
     <p class="h-mk">Manufacturers of</p>
     <div class="h-verts">
       <span>Lost Foam Castings</span>
@@ -339,29 +337,21 @@ footer{padding:2.2rem 1.75rem 3rem;border-top:1px solid rgba(201,168,108,.07);te
   <div class="sc"><span>Scroll</span><div class="scl"></div></div>
 </section>
 
-<!-- ═══ PERSONAL PORTFOLIO REDIRECT ═══ -->
-<div id="pport">
-  <div class="pp-i">
-    <p class="pp-t"><strong>Mahabhadra Shah</strong> also maintains an individual portfolio covering his personal profile, roles, and community initiatives.</p>
-    <a href="https://tinyurl.com/Mahabhadra" target="_blank" rel="noopener noreferrer" class="bs">View Personal Portfolio ↗</a>
-  </div>
-</div>
-
 <!-- ═══ CASTINGS ═══ -->
 <section class="vert" id="castings">
   <div class="v-wrap">
     <div class="v-grid">
       <div class="v-media" id="cm1">
         <div class="v-frame">
-          <img src="assets/castora-hero.webp" alt="Castora Foam Tech Lost Foam Casting facility" loading="lazy">
+          <img src="assets/castora-product-1.webp" alt="Castora Foam Tech precision steel casting" loading="lazy">
         </div>
         <div class="v-tag">Castora Foam Tech · Bhavnagar, Gujarat</div>
-        <div class="v-sub-img"><img src="assets/castora-product-1.webp" alt="Castora Foam Tech ISO container corner casting" loading="lazy"></div>
+        <div class="v-sub-img"><img src="assets/castora-door-hardware.webp" alt="Castora Foam Tech cast &amp; machined hardware component" loading="lazy"></div>
       </div>
       <div class="v-body" id="cb1">
         <span class="v-num">01 · Castings</span>
         <h3 class="v-h">Lost Foam Casting, Engineered for Scale</h3>
-        <p class="v-intro">Castora Foam Tech is a precision Lost Foam Casting (LFC) manufacturer built to reduce India's reliance on imported container components. A 40,000 sq ft automated facility in Bhavnagar produces near-net-shape steel castings with full batch traceability — from EPS pattern molding through induction melting to inspection and dispatch.</p>
+        <p class="v-intro">Castora Foam Tech is a precision Lost Foam Casting (LFC) manufacturer operating a 40,000 sq ft automated facility in Bhavnagar. The process produces near-net-shape steel castings across a wide range of components and part geometries, with full batch traceability from EPS pattern molding through induction melting to inspection and dispatch.</p>
 
         <span class="v-sub">Core Capabilities</span>
         <ul class="v-caps">
@@ -370,7 +360,7 @@ footer{padding:2.2rem 1.75rem 3rem;border-top:1px solid rgba(201,168,108,.07);te
           <li>In-house spectro &amp; NDT testing lab</li>
           <li>98% sand reclamation efficiency</li>
           <li>Near-net-shape, complex geometry castings</li>
-          <li>ISO 1161-compliant container fittings</li>
+          <li>Diverse component range, built to spec</li>
         </ul>
 
         <span class="v-sub">Industries Served</span>
@@ -618,10 +608,11 @@ footer{padding:2.2rem 1.75rem 3rem;border-top:1px solid rgba(201,168,108,.07);te
     <div class="con-grid">
       <div class="pcard" id="pc1">
         <div class="pc-name">Mahabhadra Shah</div>
-        <div class="pc-role">Castings &amp; Shipping Containers</div>
+        <div class="pc-role">Castings, Shipping Containers &amp; Engineering Solutions</div>
         <div class="pc-resp">
           <span>Castora Foam Tech</span>
           <span>APPL Containers</span>
+          <span>Engineering Solutions</span>
         </div>
         <div class="pc-phone">
           <div class="pc-ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="url(#gp1)" stroke-width="1.8" stroke-linecap="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.27 12 19.79 19.79 0 0 1 1.17 3.4 2 2 0 0 1 3.14 1h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.09 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 21 16.92z"/><defs><linearGradient id="gp1" x1="0" y1="0" x2="24" y2="24" gradientUnits="userSpaceOnUse"><stop stop-color="#e2c88a"/><stop offset="1" stop-color="#9ab8d0"/></linearGradient></defs></svg></div>
